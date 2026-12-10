@@ -1,0 +1,330 @@
+# JAVA PRACTICE WORKBOOK
+## Chapters 1–10 | Beginner to Intermediate
+
+**Objective:** Practise combining multiple Java concepts while solving real-world programming problems.
+
+**Instructions:**
+1. Solve each question independently.
+2. Don't look for solutions immediately.
+3. Identify the classes, objects, methods, and concepts required before coding.
+4. Use appropriate OOP principles.
+5. Write clean, readable, and properly structured code.
+6. Compile and execute every program using `javac` and `java`.
+7. Don't force concepts where they aren't logically required.
+
+---
+
+# LEVEL 1 — FUNDAMENTALS
+
+## QUESTION 1: Student Performance Analyzer
+
+**Scenario:** A college wants to develop a Java application to analyze student performance.
+
+Create a Student class with the following properties:
+- name
+- rollNumber
+- marks (array of 5 subjects)
+
+Requirements:
+
+1. Create a constructor to initialize student details.
+2. Create methods to:
+   - Calculate total marks.
+   - Calculate percentage.
+   - Find the highest mark.
+   - Determine whether the student passed or failed.
+3. Use an enhanced for loop to calculate total marks.
+4. Create an array of 5 Student objects.
+5. Display each student's complete performance report.
+6. Use `String.format()` to display percentage up to two decimal places.
+7. Override `toString()` to display student information.
+
+Concepts: Classes, objects, constructors, arrays, references, methods, enhanced for loop, toString(), String.format().
+
+---
+
+## QUESTION 2: Employee Salary Management
+
+**Scenario:** A company wants to calculate salaries for different types of employees.
+
+Create the following classes:
+- Employee
+- FullTimeEmployee
+- PartTimeEmployee
+- Intern
+
+Requirements:
+
+1. Employee should contain name, employeeId, and basicSalary.
+2. Create a parameterized constructor.
+3. Use inheritance to create the three child classes.
+4. Create a method named `calculateSalary()`.
+5. Override `calculateSalary()` in each child class.
+6. Overload a method named `calculateBonus()` using different parameters.
+7. Store all employees in an `ArrayList<Employee>`.
+8. Use a loop to display all employee salaries.
+9. Create a static variable to count the total number of employees.
+10. Use a static final variable for the company name.
+
+Concepts: Inheritance, polymorphism, overriding, overloading, constructors, ArrayList, static, final.
+
+---
+
+## QUESTION 3: Online Shopping Cart
+
+**Scenario:** Develop a shopping cart application for an e-commerce platform.
+
+Create the following classes:
+- Product
+- ShoppingCart
+
+Requirements:
+
+1. Product should contain productId, name, and price.
+2. Create overloaded constructors for Product.
+3. Use `ArrayList<Product>` to store products.
+4. Create the following methods:
+   - addProduct()
+   - removeProduct()
+   - displayProducts()
+   - calculateTotal()
+5. Use the Math class to calculate discounts.
+6. Convert the total price into a formatted String.
+7. Display the final bill using `String.format()`.
+8. Use `Integer.parseInt()` to convert a product ID received as a String into an integer.
+9. Use wrapper classes wherever appropriate.
+
+Concepts: Classes, objects, constructors, overloading, ArrayList, wrapper classes, parsing, Math, formatting.
+
+---
+
+# LEVEL 2 — OBJECT-ORIENTED PROGRAMMING
+
+## QUESTION 4: Banking Management System
+
+**Scenario:** A bank has different types of accounts.
+
+Create an abstract class named `BankAccount`.
+
+Properties:
+- accountHolderName
+- accountNumber
+- balance
+
+Requirements:
+
+1. Create an abstract method named `calculateInterest()`.
+2. Create a concrete method named `displayAccountDetails()`.
+3. Create two child classes:
+   - SavingsAccount
+   - CurrentAccount
+4. Override `calculateInterest()` in both classes.
+5. Use `super()` to initialize parent-class properties.
+6. Use `this()` for constructor chaining in one of the child classes.
+7. Create an ArrayList of BankAccount objects.
+8. Store different account objects in it.
+9. Use polymorphism to calculate interest.
+10. Override `toString()` in the parent or child classes.
+
+Concepts: Abstract class, abstract method, inheritance, polymorphism, constructors, this(), super(), ArrayList, Object class.
+
+---
+
+## QUESTION 5: Payment Processing System
+
+**Scenario:** An online platform supports multiple payment methods.
+
+Create an interface named `Payment`.
+
+It should contain:
+- processPayment(double amount)
+- getPaymentDetails()
+
+Implement this interface in:
+- UPIPayment
+- CreditCardPayment
+- CashPayment
+
+Requirements:
+
+1. Each payment class should implement both methods.
+2. Create a PaymentProcessor class.
+3. Create a method that accepts a Payment reference as an argument.
+4. Pass different payment objects to this method.
+5. Create a method that returns a Payment object.
+6. Store multiple payment objects in an ArrayList.
+7. Display their payment details.
+
+Concepts: Interfaces, implementation, polymorphic arguments, polymorphic return types, references, ArrayList, overriding.
+
+---
+
+## QUESTION 6: Shape Area Calculator
+
+**Scenario:** Develop a geometry application that calculates the areas of different shapes.
+
+Create an abstract class named `Shape`.
+
+Requirements:
+
+1. Create an abstract method named `calculateArea()`.
+2. Create three child classes:
+   - Circle
+   - Rectangle
+   - Square
+3. Override `calculateArea()` in each class.
+4. Use the Math class for circle area calculations.
+5. Use overloaded constructors to initialize dimensions.
+6. Create an ArrayList of Shape objects.
+7. Use polymorphism to calculate the area of every shape.
+8. Create a static variable to count the total number of shapes.
+9. Use a final variable for the value of PI or use Math.PI.
+
+Concepts: Abstract classes, overriding, polymorphism, constructors, overloading, Math, static, final, ArrayList.
+
+---
+
+# LEVEL 3 — INTERMEDIATE PROGRAMMING CHALLENGES
+
+## QUESTION 7: Quiz Application
+
+**Scenario:** Develop a quiz application that stores questions and calculates scores.
+
+Create a Question class with:
+- questionText
+- four options
+- correctAnswer
+
+Requirements:
+
+1. Create a constructor to initialize questions.
+2. Store questions in an `ArrayList<Question>`.
+3. Create a method named `checkAnswer()`.
+4. Create a method named `displayQuestion()`.
+5. Create a Quiz class.
+6. Use a loop to display questions.
+7. Calculate the final score.
+8. Use `Integer.parseInt()` if answers are received as Strings.
+9. Use `String.format()` to display the final score percentage.
+10. Override `toString()` in Question.
+
+Concepts: Classes, objects, constructors, methods, ArrayList, loops, String conversion, parsing, formatting, Object class.
+
+---
+
+## QUESTION 8: Vehicle Rental System
+
+**Scenario:** A rental company rents cars, bikes, and trucks.
+
+Create an abstract class named `Vehicle`.
+
+Properties:
+- vehicleNumber
+- brand
+- rentalPricePerDay
+
+Create three child classes:
+- Car
+- Bike
+- Truck
+
+Requirements:
+
+1. Create an abstract method named `calculateRental(int days)`.
+2. Override this method in every child class.
+3. Use overloaded constructors.
+4. Use `super()` to initialize common properties.
+5. Use `this()` for constructor chaining.
+6. Store vehicles in an ArrayList.
+7. Create a method that accepts a Vehicle reference.
+8. Create a method that returns a Vehicle object.
+9. Use Math to calculate additional charges.
+10. Use String.format() to generate a rental receipt.
+
+Concepts: Inheritance, abstract classes, polymorphism, arguments, return types, constructors, this(), super(), ArrayList, Math, formatting.
+
+---
+
+## QUESTION 9: Library Management System
+
+**Scenario:** A library wants to manage books and members.
+
+Create the following classes:
+- Book
+- Member
+- Library
+
+Requirements:
+
+1. Book should have title, author, and bookId.
+2. Member should have name and memberId.
+3. Create constructors for all classes.
+4. Store books in an ArrayList.
+5. Create the following methods:
+   - addBook()
+   - removeBook()
+   - searchBook()
+   - issueBook()
+   - returnBook()
+6. Use method overloading for searching books:
+   - Search by title.
+   - Search by book ID.
+7. Override `equals()` and `toString()` in Book.
+8. Use `==` and `equals()` to compare two Book objects.
+9. Create a static variable to count total books.
+10. Use final for a maximum borrowing limit.
+
+Concepts: Classes, objects, constructors, ArrayList, overloading, overriding, Object class, references, static, final.
+
+---
+
+# LEVEL 4 — ADVANCED INTEGRATION CHALLENGES
+
+## QUESTION 10: Employee Performance and Payroll System
+
+**Scenario:** Create an employee management application for a company.
+
+Your application should support:
+- Developers
+- Managers
+- Testers
+
+Requirements:
+
+1. Create an abstract class named Employee.
+2. Create an abstract method named `calculateSalary()`.
+3. Create an interface named Performance.
+4. Implement the interface in all employee classes.
+5. Create overloaded methods for calculating bonuses.
+6. Store all employees in an ArrayList.
+7. Use polymorphism to calculate salary and performance scores.
+8. Create a static variable to count employees.
+9. Create a static final variable for the organization name.
+10. Generate a formatted salary report.
+11. Use Math to calculate performance bonuses.
+12. Override `toString()`.
+
+Extra Challenge:
+Create a method that accepts an Employee object and returns the employee with the highest salary from an ArrayList.
+
+---
+
+## QUESTION 11: Music Playlist Manager
+
+**Scenario:** Create a music application that manages songs and playlists.
+
+Create a Song class with:
+- title
+- artist
+- duration
+- BPM
+
+Requirements:
+
+1. Create a constructor to initialize songs.
+2. Create an ArrayList to store songs.
+3. Create methods to add, remove, and display songs.
+4. Create an interface named Playable.
+5. Implement it in a MusicPlayer class.
+6. Create a method to calculate total playlist duration.
+7. Use Math for duration calculations where
