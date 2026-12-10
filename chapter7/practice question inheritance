@@ -1,0 +1,80 @@
+Q5. Method Overriding
+
+Create a parent class Shape with a method:
+public void calculateArea() {
+    System.out.println("Calculating area");
+}
+
+
+Create three child classes:
+- Circle
+- Rectangle
+- Square
+Override calculateArea() in each child class to calculate its actual area.
+
+Q6. Using super keyword
+
+Create a parent class Person with:
+- String name
+- int age
+Create a parameterized constructor.
+
+Create a child class Student with:
+- int rollNumber
+- String course
+Requirements:
+1. Initialize parent variables using super().
+2. Initialize child variables using this.
+3. Create a method to display all information.
+
+
+Level 3: Intermediate inheritance
+Q7. Multilevel Inheritance
+
+Create three classes:
+- Person → name, age
+- Employee → employeeId, salary
+- Developer → programmingLanguage
+Inheritance structure:
+Person
+
+Employee
+
+Developer
+
+
+Create a Developer object and access all properties and methods.
+
+Q8. Hierarchical Inheritance
+
+Create a parent class Account.
+
+Create three child classes:
+- SavingsAccount
+- CurrentAccount
+- FixedDepositAccount
+Give each child class its own specific properties and methods.
+
+Demonstrate how all three inherit common properties from Account.
+
+Q9. Runtime Polymorphism
+
+Create a parent class Animal with a method makeSound().
+
+Create child classes:
+- Dog
+- Cat
+- Cow
+Override makeSound() in each child class.
+
+Now create an array:
+Animal[] animals = {
+    new Dog(),
+    new Cat(),
+    new Cow()
+};
+
+
+Use a loop to call makeSound() on every object.
+
+Understand why different outputs are produced even though the reference type is Animal.
