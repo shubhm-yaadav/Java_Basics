@@ -1,0 +1,164 @@
+# Java Practice Assignment: Sorting, Generics and Comparable/Comparator
+
+## Question 1: Student Management System
+
+Create a class named `Student` with the following properties:
+
+- `String name`
+- `int rollNumber`
+- `double marks`
+
+Requirements:
+
+1. Create a constructor to initialize all properties.
+2. Create getters and setters.
+3. Override the `toString()` method.
+4. Create at least 8 Student objects.
+5. Store all Student objects in an `ArrayList<Student>` using the diamond operator (`<>`).
+
+## Question 2: Sorting a List
+
+Using the Student list created in Question 1, perform the following operations:
+
+1. Sort students according to their marks in ascending order.
+2. Sort students according to their marks in descending order.
+3. Sort students alphabetically according to their names.
+4. Sort students according to their roll numbers.
+5. Display the list after every sorting operation.
+
+## Question 3: Comparable Interface
+
+Implement the `Comparable<Student>` interface in the Student class.
+
+Requirements:
+
+1. Override the `compareTo()` method.
+2. Sort students according to their marks using `Collections.sort()`.
+3. Change the natural sorting order to sort students according to their roll numbers.
+4. Explain how `compareTo()` determines the sorting order.
+
+## Question 4: Comparator Interface
+
+Create separate Comparator classes for Student objects.
+
+Requirements:
+
+1. Create `StudentNameComparator` to sort students alphabetically.
+2. Create `StudentMarksComparator` to sort students by marks in descending order.
+3. Create `StudentRollNumberComparator` to sort students by roll numbers.
+4. Create `StudentMarksNameComparator` to sort students by marks and, when marks are equal, by name.
+5. Perform sorting using `Collections.sort()` and `List.sort()`.
+
+## Question 5: Generic Class
+
+Create a generic class named `Box<T>`.
+
+Requirements:
+
+1. Declare a generic type parameter `T`.
+2. Create a private variable of type `T`.
+3. Create a constructor.
+4. Create getter and setter methods.
+5. Create a method named `display()`.
+
+Test your class with:
+
+- `Box<String>`
+- `Box<Integer>`
+- `Box<Double>`
+- `Box<Student>`
+
+## Question 6: Generic Class with Multiple Type Parameters
+
+Create a generic class named `Pair<K, V>`.
+
+Requirements:
+
+1. Create two private variables of types `K` and `V`.
+2. Create a constructor to initialize both variables.
+3. Create getter and setter methods.
+4. Create a method to display both values.
+
+Test it with:
+
+- `Pair<Integer, String>`
+- `Pair<String, Double>`
+- `Pair<String, Student>`
+
+## Question 7: Generic Method
+
+Create a class named `Utility`.
+
+Create the following generic methods:
+
+1. `public static <T> void printArray(T[] array)`
+
+   Print all elements of any reference-type array.
+
+2. `public static <T> void displayList(List<T> list)`
+
+   Display all elements of any list.
+
+3. `public static <T> T getFirstElement(List<T> list)`
+
+   Return the first element of a list.
+
+4. `public static <T> void swap(T[] array, int i, int j)`
+
+   Swap two elements in an array.
+
+Test these methods with String, Integer, Double and Student objects.
+
+## Question 8: Generic Method with Bounded Type Parameters
+
+Create a generic method:
+
+`public static <T extends Comparable<T>> T findMaximum(T[] array)`
+
+Requirements:
+
+1. Accept an array of comparable elements.
+2. Find the largest element.
+3. Return the largest element.
+4. Test it with Integer, Double and String arrays.
+
+## Question 9: Generic Sorting Method
+
+Create a generic method:
+
+`public static <T extends Comparable<T>> void sortList(List<T> list)`
+
+Requirements:
+
+1. Accept a list of comparable elements.
+2. Sort the list in ascending order.
+3. Display the sorted list.
+4. Test it with Integer, String and Student objects.
+
+## Question 10: Employee Management System (Final Challenge)
+
+Create a class named `Employee` with:
+
+- `String name`
+- `int employeeId`
+- `double salary`
+
+Requirements:
+
+1. Create at least 10 Employee objects.
+2. Store them in an `ArrayList<Employee>` using the diamond operator.
+3. Implement `Comparable<Employee>` to sort employees by salary.
+4. Create a Comparator to sort employees by name.
+5. Create another Comparator to sort employees by employee ID.
+6. Create a Comparator to sort employees by salary in descending order.
+7. Create a generic class named `Department<T>` that can store employees or other object types.
+8. Create a generic method to find and return the employee with the highest salary.
+9. Display all employees after each sorting operation.
+
+## Bonus Challenges
+
+1. Create a generic class `Result<T>` that stores a value and provides a method to check whether it is null.
+2. Create a generic method that accepts two lists and returns a new list containing their elements.
+3. Create a generic method that finds the second-largest element in a list of comparable elements.
+4. Use Lambda Expressions to perform all the sorting operations from Question 4 without creating separate Comparator classes.
+5. Use the diamond operator with anonymous classes and understand where type inference happens.
