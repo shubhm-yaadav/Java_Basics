@@ -1,0 +1,99 @@
+JAVA OOP PRACTICE QUESTIONS – CHAPTERS 6, 7 & 8
+
+CHAPTER 6: ARRAYLIST, PRIMITIVES AND WRAPPER CLASSES
+
+Q1. Create an ArrayList<Integer> and:
+1. Add 5 integer values.
+2. Remove the second element.
+3. Update the first element.
+4. Print all elements using a for-each loop.
+5. Find the sum of all elements.
+Explain why we use Integer instead of int in an ArrayList.
+
+Q2. Consider the following code:
+int a = 10;
+Integer b = a;
+Integer c = 20;
+int d = c;
+Answer:
+1. What is autoboxing?
+2. What is unboxing?
+3. Which lines perform these operations?
+4. Are a and b objects?
+
+CHAPTER 7: INHERITANCE, POLYMORPHISM, METHOD OVERRIDING AND OVERLOADING
+
+Q3. Create a Calculator class with four methods named add():
+1. Add two integers.
+2. Add three integers.
+3. Add two double values.
+4. Add one integer and one double.
+Explain how Java decides which method to call.
+
+Q4. Create a parent class Animal with a method makeSound(). Create three child classes: Dog, Cat and Cow. Override makeSound() in each class. Create objects and call their methods.
+
+Q5. Create a parent class Employee with name, employeeId and salary. Create two child classes: Developer and Manager.
+1. Create an ArrayList<Employee>.
+2. Add three Developer objects.
+3. Add two Manager objects.
+4. Display all employees using a loop.
+
+Q6. Create a parent class Shape with a method calculateArea(). Create three child classes: Circle, Rectangle and Square. Override calculateArea() in each class. Store all objects inside an ArrayList<Shape>. Loop through the ArrayList and print the area of every shape.
+
+Q7. Create a parent class Employee with a method calculateSalary(). Create three child classes: FullTimeEmployee, PartTimeEmployee and Intern. Override calculateSalary() in each class. Also overload a method named calculateBonus() using different parameters. Store all employees in an ArrayList<Employee> and display their salaries and bonuses.
+
+CHAPTER 8: INTERFACES, ABSTRACT CLASSES, ABSTRACT METHODS AND OBJECT CLASS
+
+Q8. Create an interface Payment with a method pay(double amount). Implement it in three classes: UpiPayment, CreditCardPayment and CashPayment. Create a Payment reference, assign different objects to it and call pay(). Explain what happens when the same reference calls different implementations. 
+
+Q9. Create an abstract class Vehicle with:
+1. An instance variable brand.
+2. A constructor.
+3. A concrete method displayBrand().
+4. An abstract method start().
+Create two child classes Car and Bike and implement start() in both classes. Explain why we cannot create an object of Vehicle.
+
+Q10. Create an abstract class Person containing name, age and an abstract method showDetails(). Create an interface Skills containing displaySkills(). Create a Student class that extends Person and implements Skills. Implement both methods.
+
+Q11. Create a Student class with name and rollNumber. Override toString() and equals() methods from the Object class.
+1. Create two Student objects with identical data.
+2. Print both objects.
+3. Compare them using ==.
+4. Compare them using equals().
+Explain why == and equals() may produce different results.
+
+Q12. Create two interfaces: Camera and MusicPlayer. Camera should contain takePhoto() and MusicPlayer should contain playMusic(). Create a SmartPhone class that implements both interfaces. Create a SmartPhone object and store its reference in both interface types. Call the respective methods. Explain how interfaces allow a class to implement multiple types.
+
+CHALLENGE QUESTIONS
+
+Q13. BANKING SYSTEM
+Create an abstract class BankAccount with:
+- accountHolder
+- accountNumber
+- balance
+- deposit(double amount)
+- withdraw(double amount) as an abstract method
+- displayBalance()
+Create two child classes: SavingsAccount and CurrentAccount. Implement withdrawal differently in each class. Use an ArrayList<BankAccount> to store multiple accounts.
+
+Q14. LIBRARY MANAGEMENT SYSTEM
+Create an abstract class LibraryItem and two child classes Book and Magazine. Create an interface Borrowable and implement it in both child classes. Override toString() from the Object class. Store all items in an ArrayList<LibraryItem>. Display all library items and their borrowing status.
+
+Q15. ONLINE SHOPPING SYSTEM
+Create a small Online Shopping System with the following requirements:
+- Create an abstract class Product.
+- Create an interface Discountable.
+- Create child classes Electronics, Clothing and Books.
+- Use method overriding to calculate product prices.
+- Use method overloading for applying discounts.
+- Use an ArrayList<Product> to store products.
+- Use wrapper classes wherever appropriate.
+- Override toString() to display product information.
+- Use polymorphism to calculate the final price of each product.
+Display all products, original prices, discounts and final prices.
+
+PRACTICE RULES:
+1. Try solving each question without looking at solutions.
+2. Write the code yourself instead of copying examples.
+3. Understand the logic behind every output.
+4. Test your programs with different inputs.
