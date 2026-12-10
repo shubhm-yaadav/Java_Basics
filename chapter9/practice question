@@ -1,0 +1,145 @@
+# Intermediate Practice Questions: Classes, Objects, Constructors, Methods & Arrays (Java)
+
+---
+
+## Q1. Bank Account with Validation
+**Create:** class `Account` with `accNo`, `holderName`, `balance`.
+
+**What to do:**
+1. Constructor sets all three fields.
+2. `deposit(double amt)`: add only if `amt > 0`.
+3. `withdraw(double amt)`: allow only if `amt > 0` and `amt <= balance`. Return `true` on success, `false` otherwise.
+4. `transfer(Account to, double amt)`: withdraw from this account and deposit into `to`.
+5. In `main`, make two accounts, transfer money, and print both balances.
+
+**Logic:** `transfer` should call `withdraw` first. Only if it returns `true` do you call `to.deposit(amt)`. That way money is never added without being taken.
+
+---
+
+## Q2. Array of Objects: Employee Salary Report
+**Create:** class `Employee` with `name`, `salary`, `department`.
+
+**What to do:** in `main`, create `Employee[]` with 5 employees, then write static methods:
+1. `double averageSalary(Employee[] e)`
+2. `Employee highestPaid(Employee[] e)`
+3. `int countInDept(Employee[] e, String dept)`
+4. `void giveRaise(Employee[] e, double percent)`: increase every salary by that percent
+
+**Logic:**
+- Highest paid: set `top = e[0]`, loop from index 1, update `top` when `e[i].salary > top.salary`.
+- Compare strings with `.equals()`, not `==`: `e[i].department.equals(dept)`.
+- Raise: `e[i].salary += e[i].salary * percent / 100;`
+
+---
+
+## Q3. Rotate an Array by K Positions
+**What to do:** write `void rotateLeft(int[] a, int k)`. For `{1,2,3,4,5}` and `k = 2`, the result is `{3,4,5,1,2}`.
+
+**Logic (reversal method):**
+1. `k = k % n` so that large k still works.
+2. Reverse the first `k` elements.
+3. Reverse the remaining `n-k` elements.
+4. Reverse the whole array.
+
+Write a helper `reverse(int[] a, int start, int end)` and call it three times. Use two pointers inside it and swap while `start < end`.
+
+---
+
+## Q4. Matrix Multiplication
+**What to do:** write `int[][] multiply(int[][] a, int[][] b)` for two 3x3 matrices.
+
+**Logic:**
+1. Create `c = new int[3][3]`.
+2. Use three nested loops: `i` for rows of `a`, `j` for columns of `b`, `k` for the common dimension.
+3. `c[i][j] += a[i][k] * b[k][j];`
+
+**Check:** multiplying any matrix by the identity matrix should return the same matrix.
+
+---
+
+## Q5. Parking Lot System
+**Create:** class `ParkingLot` with a `String[] slots` array (size 5, `null` means empty).
+
+**What to do:**
+1. Constructor creates the array.
+2. `boolean park(String carNo)`: find the first empty slot, store the car, return `true`. If the lot is full, return `false`.
+3. `boolean leave(String carNo)`: find the car, set that slot to `null`, return `true`. If not found, return `false`.
+4. `int availableSlots()`: count the `null` entries.
+5. `void display()`: print each slot as "Slot 1: KA01..." or "Slot 1: Empty".
+
+**Logic:** use a loop with `if (slots[i] == null)` to find a free slot, and `.equals()` to find a car.
+
+---
+
+## Q6. Student Result Using 2D Array
+**What to do:** store marks of 4 students in 3 subjects in `int[][] marks`.
+
+1. Print each student's **total** and **average**.
+2. Print the **highest mark in each subject** (column-wise).
+3. Print the **topper** (the student with the highest total).
+
+**Logic:**
+- Row-wise (per student): the outer loop is the student `i`, the inner loop adds `marks[i][j]`.
+- Column-wise (per subject): swap the loops, so the outer loop is the subject `j` and the inner loop is the student `i`.
+- Keep `maxTotal` and `topperIndex` and update them as you go.
+
+---
+
+## Q7. Fraction Class
+**Create:** class `Fraction` with `numerator` and `denominator`.
+
+**What to do:**
+1. Constructor sets both values (if the denominator is 0, set it to 1).
+2. `Fraction add(Fraction other)`: returns a new `Fraction`.
+3. `Fraction multiply(Fraction other)`
+4. `void simplify()`: divide both parts by their GCD.
+5. `void display()`: print as `a/b`.
+
+**Logic:**
+- Add: `num = n1*d2 + n2*d1`, `den = d1*d2`.
+- GCD (helper method): `while (b != 0) { t = b; b = a % b; a = t; } return a;`
+- A method can **return an object** by creating one with `new Fraction(...)` and returning it.
+
+---
+
+## Q8. Library Management
+**Create:** class `Book` with `title`, `author`, `isIssued`, and class `Library` with a `Book[] books` array and a `count`.
+
+**What to do:**
+1. `Library` constructor creates the array with a given capacity.
+2. `void addBook(Book b)`: add at index `count`, then `count++` (check the array isn't full).
+3. `boolean issueBook(String title)`: search by title, issue it if it exists and isn't already issued.
+4. `boolean returnBook(String title)`
+5. `void showAvailable()`: print only books that are not issued.
+
+**Logic:** the `count` variable tracks how many slots are actually used, so loops run to `count`, not `books.length`.
+
+---
+
+## Q9. Remove an Element from an Array
+**What to do:** write `int[] removeElement(int[] a, int value)` that returns a new array without the first occurrence of `value`. For `{4,7,2,7,9}` and value `7`, return `{4,2,7,9}`.
+
+**Logic:**
+1. Find the index of `value` with a loop. If not found, return the original array.
+2. Create `result = new int[a.length - 1]`.
+3. Copy elements before the index, skip it, then copy the rest (`k` tracks the position in `result`).
+
+---
+
+## Q10. Employee Static Counter and ID Generator
+**Create:** class `Employee` with `id`, `name`, and a `static int nextId = 100`.
+
+**What to do:**
+1. In the constructor, set `id = nextId++` so each new employee gets 101, 102, ... automatically.
+2. Add `static int getTotalEmployees()`.
+3. Create 4 employees and print each id and the total.
+
+**Logic:** a `static` variable is shared by all objects, so every `new` sees the updated value. A static method cannot use `this` or instance fields.
+
+---
+
+## Practice Tips
+- Write the **class design first** (fields, constructor, methods), then `main`.
+- Use `.equals()` for Strings and objects, `==` for primitives.
+- Check for `null` before using an array slot that may be empty.
+- Test edge cases: empty array, one element, element not found, full array.
